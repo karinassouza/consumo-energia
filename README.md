@@ -29,6 +29,6 @@ O resultado é apresentado em **kWh por mês**, junto com uma estimativa de cust
 
 ▶️ Como executar
 
-1. Clone o repositório
-2. Entre na pasta do projeto
-3. Execute o arquivo.
+1. Copie o código
+2. Entre no python (https://www.online-python.com/)
+3. Execute o código.
